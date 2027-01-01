@@ -1,5 +1,5 @@
 window.MARKET_DATA = {
-  "generatedAt": "2026-12-31T02:55:14+00:00",
+  "generatedAt": "2027-01-01T03:01:45+00:00",
   "provider": "Alpha Vantage GLOBAL_QUOTE",
   "currencyNote": "O preço é exibido na moeda do instrumento listado.",
   "indicators": {
@@ -12,11 +12,11 @@ window.MARKET_DATA = {
       "currency": "USD",
       "relationType": "proxy_parent",
       "relationLabel": "Proxy: controladora da Acura",
-      "price": 35.53,
-      "change": 0.56,
-      "changePercent": 1.6014,
-      "latestTradingDay": "2026-12-30",
-      "lastUpdated": "2026-12-31T02:51:55+00:00",
+      "price": 35.5,
+      "change": -0.03,
+      "changePercent": -0.0844,
+      "latestTradingDay": "2026-12-31",
+      "lastUpdated": "2027-01-01T02:58:27+00:00",
       "status": "ok"
     },
     "Apollo": {
@@ -77,10 +77,10 @@ window.MARKET_DATA = {
       "relationType": "direct",
       "relationLabel": "Cotação direta da fabricante",
       "price": 30.0,
-      "change": -0.74,
-      "changePercent": -2.4073,
-      "latestTradingDay": "2026-12-30",
-      "lastUpdated": "2026-12-31T02:52:10+00:00",
+      "change": 0.0,
+      "changePercent": 0.0,
+      "latestTradingDay": "2026-12-31",
+      "lastUpdated": "2027-01-01T02:58:40+00:00",
       "status": "ok"
     },
     "Audi": {
@@ -96,7 +96,7 @@ window.MARKET_DATA = {
       "change": 0.16,
       "changePercent": 0.23,
       "latestTradingDay": "2026-12-30",
-      "lastUpdated": "2026-12-31T02:52:23+00:00",
+      "lastUpdated": "2027-01-01T02:58:53+00:00",
       "status": "ok"
     },
     "BMW": {
@@ -112,7 +112,7 @@ window.MARKET_DATA = {
       "change": 0.06,
       "changePercent": 0.0957,
       "latestTradingDay": "2026-12-30",
-      "lastUpdated": "2026-12-31T02:52:36+00:00",
+      "lastUpdated": "2027-01-01T02:59:06+00:00",
       "status": "ok"
     },
     "Bizzarrini": {
@@ -160,7 +160,7 @@ window.MARKET_DATA = {
       "change": 0.47,
       "changePercent": 0.9891,
       "latestTradingDay": "2026-12-30",
-      "lastUpdated": "2026-12-31T02:52:49+00:00",
+      "lastUpdated": "2027-01-01T02:59:19+00:00",
       "status": "ok"
     },
     "Chevrolet": {
@@ -172,11 +172,11 @@ window.MARKET_DATA = {
       "currency": "USD",
       "relationType": "proxy_parent",
       "relationLabel": "Proxy: controladora da Chevrolet",
-      "price": 90.63,
-      "change": 0.01,
-      "changePercent": 0.011,
-      "latestTradingDay": "2026-12-30",
-      "lastUpdated": "2026-12-31T02:53:02+00:00",
+      "price": 90.31,
+      "change": -0.32,
+      "changePercent": -0.3531,
+      "latestTradingDay": "2026-12-31",
+      "lastUpdated": "2027-01-01T02:59:32+00:00",
       "status": "ok"
     },
     "Czinger": {
@@ -300,11 +300,11 @@ window.MARKET_DATA = {
       "currency": "USD",
       "relationType": "direct",
       "relationLabel": "Cotação direta da fabricante",
-      "price": 411.61,
-      "change": -0.33,
-      "changePercent": -0.0801,
-      "latestTradingDay": "2026-12-30",
-      "lastUpdated": "2026-12-31T02:53:15+00:00",
+      "price": 408.39,
+      "change": -3.22,
+      "changePercent": -0.7823,
+      "latestTradingDay": "2026-12-31",
+      "lastUpdated": "2027-01-01T02:59:45+00:00",
       "status": "ok"
     },
     "Ford": {
@@ -316,11 +316,11 @@ window.MARKET_DATA = {
       "currency": "USD",
       "relationType": "direct",
       "relationLabel": "Cotação direta da fabricante",
-      "price": 12.43,
-      "change": -0.09,
-      "changePercent": -0.7188,
-      "latestTradingDay": "2026-12-30",
-      "lastUpdated": "2026-12-31T02:53:28+00:00",
+      "price": 12.39,
+      "change": -0.04,
+      "changePercent": -0.3218,
+      "latestTradingDay": "2026-12-31",
+      "lastUpdated": "2027-01-01T02:59:58+00:00",
       "status": "ok"
     },
     "Glickenhaus": {
@@ -412,11 +412,11 @@ window.MARKET_DATA = {
       "currency": "USD",
       "relationType": "direct",
       "relationLabel": "Cotação direta da fabricante",
-      "price": 35.53,
-      "change": 0.56,
-      "changePercent": 1.6014,
-      "latestTradingDay": "2026-12-30",
-      "lastUpdated": "2026-12-31T02:51:55+00:00",
+      "price": 35.5,
+      "change": -0.03,
+      "changePercent": -0.0844,
+      "latestTradingDay": "2026-12-31",
+      "lastUpdated": "2027-01-01T02:58:27+00:00",
       "status": "ok"
     },
     "Jaguar": {
@@ -480,7 +480,7 @@ window.MARKET_DATA = {
       "change": 0.16,
       "changePercent": 0.23,
       "latestTradingDay": "2026-12-30",
-      "lastUpdated": "2026-12-31T02:52:23+00:00",
+      "lastUpdated": "2027-01-01T02:58:53+00:00",
       "status": "ok"
     },
     "Lexus": {
@@ -492,11 +492,11 @@ window.MARKET_DATA = {
       "currency": "USD",
       "relationType": "proxy_parent",
       "relationLabel": "Proxy: controladora da Lexus",
-      "price": 222.43,
-      "change": 2.57,
-      "changePercent": 1.1689,
-      "latestTradingDay": "2026-12-30",
-      "lastUpdated": "2026-12-31T02:53:54+00:00",
+      "price": 222.23,
+      "change": -0.2,
+      "changePercent": -0.0899,
+      "latestTradingDay": "2026-12-31",
+      "lastUpdated": "2027-01-01T03:00:25+00:00",
       "status": "ok"
     },
     "Lotus": {
@@ -508,11 +508,11 @@ window.MARKET_DATA = {
       "currency": "USD",
       "relationType": "proxy_affiliated",
       "relationLabel": "Proxy: empresa listada associada à marca Lotus",
-      "price": 0.2146,
-      "change": 0.016,
-      "changePercent": 8.0564,
-      "latestTradingDay": "2026-12-30",
-      "lastUpdated": "2026-12-31T02:54:07+00:00",
+      "price": 0.2282,
+      "change": 0.0136,
+      "changePercent": 6.3374,
+      "latestTradingDay": "2026-12-31",
+      "lastUpdated": "2027-01-01T03:00:38+00:00",
       "status": "ok"
     },
     "Lykan": {
@@ -540,11 +540,11 @@ window.MARKET_DATA = {
       "currency": "USD",
       "relationType": "proxy_parent",
       "relationLabel": "Proxy: controladora da Maserati",
-      "price": 3.03,
-      "change": -0.07,
-      "changePercent": -2.2581,
-      "latestTradingDay": "2026-12-30",
-      "lastUpdated": "2026-12-31T02:54:21+00:00",
+      "price": 3.0,
+      "change": -0.03,
+      "changePercent": -0.9901,
+      "latestTradingDay": "2026-12-31",
+      "lastUpdated": "2027-01-01T03:00:51+00:00",
       "status": "ok"
     },
     "McLaren": {
@@ -576,7 +576,7 @@ window.MARKET_DATA = {
       "change": 0.185,
       "changePercent": 0.4658,
       "latestTradingDay": "2026-12-30",
-      "lastUpdated": "2026-12-31T02:54:34+00:00",
+      "lastUpdated": "2027-01-01T03:01:04+00:00",
       "status": "ok"
     },
     "Mercedes-Benz": {
@@ -592,7 +592,7 @@ window.MARKET_DATA = {
       "change": 0.185,
       "changePercent": 0.4658,
       "latestTradingDay": "2026-12-30",
-      "lastUpdated": "2026-12-31T02:54:34+00:00",
+      "lastUpdated": "2027-01-01T03:01:04+00:00",
       "status": "ok"
     },
     "Mosler": {
@@ -620,11 +620,11 @@ window.MARKET_DATA = {
       "currency": "USD",
       "relationType": "direct",
       "relationLabel": "Cotação direta da fabricante",
-      "price": 2.5,
-      "change": -0.03,
-      "changePercent": -1.1858,
-      "latestTradingDay": "2026-12-30",
-      "lastUpdated": "2026-12-31T02:54:47+00:00",
+      "price": 2.53,
+      "change": 0.03,
+      "changePercent": 1.2,
+      "latestTradingDay": "2026-12-31",
+      "lastUpdated": "2027-01-01T03:01:17+00:00",
       "status": "ok"
     },
     "Naran": {
@@ -668,11 +668,11 @@ window.MARKET_DATA = {
       "currency": "USD",
       "relationType": "direct",
       "relationLabel": "Cotação ADR da fabricante",
-      "price": 3.26,
-      "change": -0.01,
-      "changePercent": -0.3058,
-      "latestTradingDay": "2026-12-30",
-      "lastUpdated": "2026-12-31T02:55:00+00:00",
+      "price": 3.13,
+      "change": -0.13,
+      "changePercent": -3.9877,
+      "latestTradingDay": "2026-12-31",
+      "lastUpdated": "2027-01-01T03:01:30+00:00",
       "status": "ok"
     },
     "Noble": {
@@ -716,12 +716,12 @@ window.MARKET_DATA = {
       "currency": "INR",
       "relationType": "proxy_parent",
       "relationLabel": "Proxy: controladora da Pininfarina",
-      "price": 3414.5,
-      "change": -42.55,
-      "changePercent": -1.2308,
-      "latestTradingDay": "2026-12-30",
-      "lastUpdated": "2026-12-31T02:55:14+00:00",
-      "status": "ok"
+      "price": null,
+      "change": null,
+      "changePercent": null,
+      "latestTradingDay": "",
+      "lastUpdated": "",
+      "status": "no_quote"
     },
     "Porsche": {
       "brand": "Porsche",
@@ -736,7 +736,7 @@ window.MARKET_DATA = {
       "change": 0.47,
       "changePercent": 0.9891,
       "latestTradingDay": "2026-12-30",
-      "lastUpdated": "2026-12-31T02:52:49+00:00",
+      "lastUpdated": "2027-01-01T02:59:19+00:00",
       "status": "ok"
     },
     "Praga": {
@@ -892,11 +892,11 @@ window.MARKET_DATA = {
       "currency": "USD",
       "relationType": "direct",
       "relationLabel": "Cotação direta da fabricante",
-      "price": 222.43,
-      "change": 2.57,
-      "changePercent": 1.1689,
-      "latestTradingDay": "2026-12-30",
-      "lastUpdated": "2026-12-31T02:53:54+00:00",
+      "price": 222.23,
+      "change": -0.2,
+      "changePercent": -0.0899,
+      "latestTradingDay": "2026-12-31",
+      "lastUpdated": "2027-01-01T03:00:25+00:00",
       "status": "ok"
     },
     "Tushek": {
