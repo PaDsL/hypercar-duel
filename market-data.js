@@ -1,5 +1,5 @@
 window.MARKET_DATA = {
-  "generatedAt": "2027-01-01T03:01:45+00:00",
+  "generatedAt": "2027-01-02T02:50:30+00:00",
   "provider": "Alpha Vantage GLOBAL_QUOTE",
   "currencyNote": "O preço é exibido na moeda do instrumento listado.",
   "indicators": {
@@ -16,7 +16,7 @@ window.MARKET_DATA = {
       "change": -0.03,
       "changePercent": -0.0844,
       "latestTradingDay": "2026-12-31",
-      "lastUpdated": "2027-01-01T02:58:27+00:00",
+      "lastUpdated": "2027-01-02T02:47:12+00:00",
       "status": "ok"
     },
     "Apollo": {
@@ -80,7 +80,7 @@ window.MARKET_DATA = {
       "change": 0.0,
       "changePercent": 0.0,
       "latestTradingDay": "2026-12-31",
-      "lastUpdated": "2027-01-01T02:58:40+00:00",
+      "lastUpdated": "2027-01-02T02:47:25+00:00",
       "status": "ok"
     },
     "Audi": {
@@ -96,7 +96,7 @@ window.MARKET_DATA = {
       "change": 0.16,
       "changePercent": 0.23,
       "latestTradingDay": "2026-12-30",
-      "lastUpdated": "2027-01-01T02:58:53+00:00",
+      "lastUpdated": "2027-01-02T02:47:38+00:00",
       "status": "ok"
     },
     "BMW": {
@@ -112,7 +112,7 @@ window.MARKET_DATA = {
       "change": 0.06,
       "changePercent": 0.0957,
       "latestTradingDay": "2026-12-30",
-      "lastUpdated": "2027-01-01T02:59:06+00:00",
+      "lastUpdated": "2027-01-02T02:47:52+00:00",
       "status": "ok"
     },
     "Bizzarrini": {
@@ -160,7 +160,7 @@ window.MARKET_DATA = {
       "change": 0.47,
       "changePercent": 0.9891,
       "latestTradingDay": "2026-12-30",
-      "lastUpdated": "2027-01-01T02:59:19+00:00",
+      "lastUpdated": "2027-01-02T02:48:05+00:00",
       "status": "ok"
     },
     "Chevrolet": {
@@ -176,7 +176,7 @@ window.MARKET_DATA = {
       "change": -0.32,
       "changePercent": -0.3531,
       "latestTradingDay": "2026-12-31",
-      "lastUpdated": "2027-01-01T02:59:32+00:00",
+      "lastUpdated": "2027-01-02T02:48:18+00:00",
       "status": "ok"
     },
     "Czinger": {
@@ -304,7 +304,7 @@ window.MARKET_DATA = {
       "change": -3.22,
       "changePercent": -0.7823,
       "latestTradingDay": "2026-12-31",
-      "lastUpdated": "2027-01-01T02:59:45+00:00",
+      "lastUpdated": "2027-01-02T02:48:31+00:00",
       "status": "ok"
     },
     "Ford": {
@@ -320,7 +320,7 @@ window.MARKET_DATA = {
       "change": -0.04,
       "changePercent": -0.3218,
       "latestTradingDay": "2026-12-31",
-      "lastUpdated": "2027-01-01T02:59:58+00:00",
+      "lastUpdated": "2027-01-02T02:48:44+00:00",
       "status": "ok"
     },
     "Glickenhaus": {
@@ -416,7 +416,7 @@ window.MARKET_DATA = {
       "change": -0.03,
       "changePercent": -0.0844,
       "latestTradingDay": "2026-12-31",
-      "lastUpdated": "2027-01-01T02:58:27+00:00",
+      "lastUpdated": "2027-01-02T02:47:12+00:00",
       "status": "ok"
     },
     "Jaguar": {
@@ -480,7 +480,7 @@ window.MARKET_DATA = {
       "change": 0.16,
       "changePercent": 0.23,
       "latestTradingDay": "2026-12-30",
-      "lastUpdated": "2027-01-01T02:58:53+00:00",
+      "lastUpdated": "2027-01-02T02:47:38+00:00",
       "status": "ok"
     },
     "Lexus": {
@@ -496,7 +496,7 @@ window.MARKET_DATA = {
       "change": -0.2,
       "changePercent": -0.0899,
       "latestTradingDay": "2026-12-31",
-      "lastUpdated": "2027-01-01T03:00:25+00:00",
+      "lastUpdated": "2027-01-02T02:49:10+00:00",
       "status": "ok"
     },
     "Lotus": {
@@ -512,7 +512,7 @@ window.MARKET_DATA = {
       "change": 0.0136,
       "changePercent": 6.3374,
       "latestTradingDay": "2026-12-31",
-      "lastUpdated": "2027-01-01T03:00:38+00:00",
+      "lastUpdated": "2027-01-02T02:49:23+00:00",
       "status": "ok"
     },
     "Lykan": {
@@ -544,7 +544,7 @@ window.MARKET_DATA = {
       "change": -0.03,
       "changePercent": -0.9901,
       "latestTradingDay": "2026-12-31",
-      "lastUpdated": "2027-01-01T03:00:51+00:00",
+      "lastUpdated": "2027-01-02T02:49:36+00:00",
       "status": "ok"
     },
     "McLaren": {
@@ -576,7 +576,7 @@ window.MARKET_DATA = {
       "change": 0.185,
       "changePercent": 0.4658,
       "latestTradingDay": "2026-12-30",
-      "lastUpdated": "2027-01-01T03:01:04+00:00",
+      "lastUpdated": "2027-01-02T02:49:50+00:00",
       "status": "ok"
     },
     "Mercedes-Benz": {
@@ -592,7 +592,7 @@ window.MARKET_DATA = {
       "change": 0.185,
       "changePercent": 0.4658,
       "latestTradingDay": "2026-12-30",
-      "lastUpdated": "2027-01-01T03:01:04+00:00",
+      "lastUpdated": "2027-01-02T02:49:50+00:00",
       "status": "ok"
     },
     "Mosler": {
@@ -624,7 +624,7 @@ window.MARKET_DATA = {
       "change": 0.03,
       "changePercent": 1.2,
       "latestTradingDay": "2026-12-31",
-      "lastUpdated": "2027-01-01T03:01:17+00:00",
+      "lastUpdated": "2027-01-02T02:50:03+00:00",
       "status": "ok"
     },
     "Naran": {
@@ -672,7 +672,7 @@ window.MARKET_DATA = {
       "change": -0.13,
       "changePercent": -3.9877,
       "latestTradingDay": "2026-12-31",
-      "lastUpdated": "2027-01-01T03:01:30+00:00",
+      "lastUpdated": "2027-01-02T02:50:16+00:00",
       "status": "ok"
     },
     "Noble": {
@@ -736,7 +736,7 @@ window.MARKET_DATA = {
       "change": 0.47,
       "changePercent": 0.9891,
       "latestTradingDay": "2026-12-30",
-      "lastUpdated": "2027-01-01T02:59:19+00:00",
+      "lastUpdated": "2027-01-02T02:48:05+00:00",
       "status": "ok"
     },
     "Praga": {
@@ -896,7 +896,7 @@ window.MARKET_DATA = {
       "change": -0.2,
       "changePercent": -0.0899,
       "latestTradingDay": "2026-12-31",
-      "lastUpdated": "2027-01-01T03:00:25+00:00",
+      "lastUpdated": "2027-01-02T02:49:10+00:00",
       "status": "ok"
     },
     "Tushek": {
